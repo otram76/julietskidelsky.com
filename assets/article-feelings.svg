@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="title desc">
+  <title id="title">Finding words for feelings</title>
+  <desc id="desc">A circle of soft light and overlapping paper-like forms in warm cream, sage and sand.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#ecebdc"/><stop offset="1" stop-color="#d9dfcd"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#fff8df"/><stop offset=".75" stop-color="#f5e8c9"/><stop offset="1" stop-color="#e5d5b5"/></radialGradient>
+    <linearGradient id="sage" x2=".6" y2="1"><stop stop-color="#829078"/><stop offset="1" stop-color="#4f6754"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".045"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+  </defs>
+  <g filter="url(#grain)">
+    <path fill="url(#paper)" d="M0 0h800v560H0z"/>
+    <circle cx="539" cy="193" r="137" fill="url(#light)"/>
+    <path d="M-75 515c80-142 87-238 205-257 103-16 113 130 224 153 116 25 174-77 267-39 82 35 107 130 234 188H-75Z" fill="#b7bfa4"/>
+    <path d="M-32 560V342c0-112 83-195 184-181 96 13 109 121 134 210 23 82 76 118 134 189Z" fill="url(#sage)"/>
+    <path d="M319 560c-28-99-7-160 64-180 93-27 137 71 212 54 79-17 117-106 205-84v210Z" fill="#c2a788"/>
+    <path d="M0 560c152-44 244-89 343-74 106 16 169 61 299 74Z" fill="#e2cfb1"/>
+    <path d="M132 130c100-41 189-30 258 16M103 109c112-47 220-31 298 12" fill="none" stroke="#98a28d" stroke-width="1.5" opacity=".52"/>
+    <path d="M392 204c48-20 92-19 137 1" fill="none" stroke="#fcf5dd" stroke-width="2" opacity=".72"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="title desc">
+  <title id="title">Patterns of connection</title>
+  <desc id="desc">Two rounded forms in deep green and warm sand overlap with gentle curves against a cream background.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#e9e5d6"/><stop offset="1" stop-color="#f4efe3"/></linearGradient>
+    <linearGradient id="green" x2="1" y2="1"><stop stop-color="#6d8067"/><stop offset="1" stop-color="#405a48"/></linearGradient>
+    <linearGradient id="sand" x2="1" y2="1"><stop stop-color="#d6bea0"/><stop offset="1" stop-color="#b99b7d"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".04"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+  </defs>
+  <g filter="url(#grain)">
+    <path fill="url(#paper)" d="M0 0h800v560H0z"/>
+    <path d="M58 490c163-22 274-36 380-26 139 14 205 41 362 16v80H0Z" fill="#d5d9c5"/>
+    <ellipse cx="376" cy="485" rx="255" ry="23" fill="#b6b9a5" opacity=".29"/>
+    <path d="M149 472V220c0-101 62-158 133-158s133 57 133 158v252Z" fill="url(#green)"/>
+    <path d="M391 472V284c0-100 59-155 129-155 78 0 139 59 139 155v188Z" fill="url(#sand)"/>
+    <path d="M350 472V294c0-52 21-94 62-123 3 15 3 33 3 49v252Z" fill="#87917b" opacity=".67"/>
+    <path d="M208 337c97-83 202-98 305-56 52 21 91 56 129 98" fill="none" stroke="#efe6cd" stroke-width="3" opacity=".87"/>
+    <path d="M183 364c112-94 232-110 343-62 53 22 94 57 131 96" fill="none" stroke="#c6cbb6" stroke-width="1.7" opacity=".7"/>
+    <circle cx="576" cy="98" r="26" fill="#dfcaa5"/>
+    <path d="M71 124h68M105 90v68" stroke="#a3af98" stroke-width="1.5" opacity=".45"/>
+  </g>
+</svg>

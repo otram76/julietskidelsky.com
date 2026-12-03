@@ -3,7 +3,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const out=path.join(root,'dist');
-const routes=['/','/about/','/blog/','/contact/','/privacy/'];
+const articles=JSON.parse(await fs.readFile(path.join(root,'articles.json'),'utf8'));
+const forms=JSON.parse(await fs.readFile(path.join(root,'forms.json'),'utf8'));
+const routes=['/','/about/','/blog/','/contact/','/newsletter/','/privacy/',...articles.map(article=>`/blog/${article.slug}/`)];
 let failures=[];
 for(const route of [...routes,'/404.html']){
  const file=path.join(out,route.endsWith('.html')?route:route+'index.html');
@@ -20,7 +22,23 @@ for(const route of [...routes,'/404.html']){
  for(const match of html.matchAll(/<img\b[^>]*>/g)){if(!/alt="[^"]*"/.test(match[0]))failures.push(route+': image missing alt');}
 }
 const contact=await fs.readFile(path.join(out,'contact/index.html'),'utf8');
-if(!contact.includes('Open email draft')||!contact.includes('Nothing entered here is submitted'))failures.push('Contact flow must explain email-draft behaviour');
+if(!contact.includes(forms.contact.embed)||!contact.includes('title="Contact Juliet"')||contact.includes('data-email-form'))failures.push('Contact must use the real Notion form');
+const newsletter=await fs.readFile(path.join(out,'newsletter/index.html'),'utf8');
+if(!forms.newsletter?.embed||!newsletter.includes(forms.newsletter.embed))failures.push('Newsletter must use the real Notion form');
+for(const route of ['/','/blog/']){
+ const html=await fs.readFile(path.join(out,route,'index.html'),'utf8');
+ if((html.match(/<article class="article-card">/g)||[]).length!==3)failures.push(route+': expected three complete article cards');
+ if(!html.includes('Subscribe to my weekly newsletter'))failures.push(route+': newsletter box missing');
+}
+for(const article of articles){
+ const html=await fs.readFile(path.join(out,'blog',article.slug,'index.html'),'utf8');
+ if(!html.includes('Placeholder article — sample content for this website preview.'))failures.push(article.slug+': sample label missing');
+ if(!html.includes('It is not a published article by Juliet.'))failures.push(article.slug+': sample provenance missing');
+}
+const home=await fs.readFile(path.join(out,'index.html'),'utf8');
+if(home.includes('juliet-skidelsky-2696a7453'))failures.push('Known-wrong LinkedIn URL must not be published');
+if(!home.includes('/assets/therapy-room.svg'))failures.push('Original room illustration missing');
+if(!home.includes('social-bar')||!home.includes('https://x.com/julietskidelsky'))failures.push('Prominent social navigation missing');
 const robots=await fs.readFile(path.join(out,'robots.txt'),'utf8');
 if(!robots.includes('Disallow: /'))failures.push('Preview robots restriction missing');
-if(failures.length){console.error(failures.join('\n'));process.exitCode=1;}else console.log('Checked all routes, internal assets, preview indexing, image alt text, private-source exclusions and contact behaviour.');
+if(failures.length){console.error(failures.join('\n'));process.exitCode=1;}else console.log('Checked all routes, article cards and sample labels, real form embeds, original illustration, social navigation, internal assets, preview indexing, alt text and private-source exclusions.');

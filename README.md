@@ -2,7 +2,7 @@
 
 Preliminary static website for Juliet Skidelsky Therapy, hosted on SiteGround at https://julietskidelsky.com.
 
-The first design uses warm off-white, sage, muted sand and charcoal; serif headings; an original SVG room illustration and logo; and a supplied professional portrait. It contains Home, About, Articles, Contact and Privacy, plus a custom 404 page. There is no podcast.
+The first design uses warm off-white, sage, muted sand and charcoal; serif headings; an original SVG room illustration and logo; and a supplied professional portrait. It contains Home, About, Articles, three sample article pages, Contact, Newsletter and Privacy, plus a custom 404 page. There is no podcast.
 
 ## Build and check
 
@@ -21,10 +21,10 @@ The deterministic build emits `dist/` and a SHA-256 release manifest. The versio
 ## Preview status
 
 - All pages include `noindex, nofollow, noarchive`. `robots.txt` disallows crawling and `.htaccess` adds an X-Robots-Tag. These are search indexing requests, not access restrictions.
-- Newsletter subscriptions and Notion form submissions are not connected. The contact form validates its fields and opens an email draft; it does not submit data or show a false delivery confirmation.
-- Articles are explicitly coming soon because no approved articles are available.
+- Contact and newsletter use public native Notion Forms feeding the existing private response database. Newsletter signup requires explicit consent. Both forms have been tested; clearly labelled test records must be excluded from mailings. Email alerts to Juliet are not configured because her sending account is not connected. Newsletter collection is enabled; automated mailings have not begun.
+- Three articles are explicitly labelled sample placeholders, without a Juliet byline. Matching records are saved as Draft in the existing Blog CMS. They demonstrate the article layout and are not approved editorial content.
 - Professional copy avoids unverified qualifications, accreditation, fees, availability and claims about outcomes.
-- There are no analytics scripts, external fonts, third-party embedded media or browser storage.
+- There are no analytics scripts, external fonts or local browser storage. Native Notion Forms are the only embedded third-party service; the privacy page describes their use.
 - Automatic Notion publishing remains disabled and unconfigured. This release is a manual public design preview authorised by the site owner.
 
 ## Deployment and recovery
@@ -38,3 +38,9 @@ For rollback to the initial holding page, rename this release's `index.html` so 
 ## Design refinement
 
 Preview 02 centres the visitor, Juliet and the therapeutic relationship. The original room illustration remains in the hero, as requested. The room is an implicit reference for warmth and familiarity, not the subject of the copy or selling point. Repeated room/space hooks were removed from headlines, article and newsletter sections, About copy and metadata.
+
+## Preview 03
+
+All four design benchmarks were visually inspected: JT Therapy (abstract image cards and serif hierarchy), BreakAwake (human portraits, split rows and clear calls to action), Counselling Beckenham (readable question panels), and Amie Stoppard Therapy (portrait presence and practical information sections). This release applies those patterns within the existing warm design, without the cold grey imagery, sales urgency, scroll animations or stock filler the owner disliked.
+
+Home and Articles now show three image/title/excerpt/date cards and complete sample pages. Contact and Newsletter embed the public forms; the response database remains private. LinkedIn and X have a dedicated social navigation component. The known-wrong LinkedIn URL has been removed pending a verified replacement; its button renders automatically when the correct URL is supplied in content.json. X appears prominently in the top bar, footer and contact details. CSS and JavaScript references include the release version to avoid stale cached assets.

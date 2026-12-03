@@ -16,19 +16,3 @@ if(menuButton&&navigation){
     }
   });
 }
-const emailForm=document.querySelector('[data-email-form]');
-if(emailForm){
-  emailForm.addEventListener('submit',event=>{
-    event.preventDefault();
-    if(!emailForm.reportValidity())return;
-    const data=new FormData(emailForm);
-    const name=String(data.get('name')||'').trim();
-    const email=String(data.get('email')||'').trim();
-    const message=String(data.get('message')||'').trim();
-    const body=`Hello Juliet,\n\n${message}\n\n${name}\n${email}`;
-    const href='mailto:js@julietskidelsky.com?subject='+encodeURIComponent('Website enquiry')+'&body='+encodeURIComponent(body);
-    const feedback=document.querySelector('[data-form-feedback]');
-    feedback.textContent='Your email app will open with a draft. Please review and send it there. If it does not open, email js@julietskidelsky.com directly.';
-    window.location.href=href;
-  });
-}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="title desc">
+  <title id="title">Listening to the whole experience</title>
+  <desc id="desc">Layered organic forms and a series of gentle waves in sage, charcoal and warm cream.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#dce2d0"/><stop offset="1" stop-color="#e8e7d9"/></linearGradient>
+    <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#8d9b80"/><stop offset="1" stop-color="#566f58"/></linearGradient>
+    <linearGradient id="warm" x2="1" y2="1"><stop stop-color="#e4d2b4"/><stop offset="1" stop-color="#c7ad8b"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".04"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+  </defs>
+  <g filter="url(#grain)">
+    <path fill="url(#paper)" d="M0 0h800v560H0z"/>
+    <path d="M-20 414c113-73 180-95 283-72 92 21 132 102 230 107 92 5 186-50 307-20v131H-20Z" fill="#c6ceb8"/>
+    <path d="M409 411c-114-26-180-80-180-169 0-73 62-132 140-132 97 0 174 78 204 165 17 49 9 91-26 119-34 26-80 29-138 17Z" fill="url(#leaf)"/>
+    <path d="M344 463c-82-6-138-41-139-100-2-49 45-94 106-103 73-10 99 32 143 58 47 29 97 18 123 55 29 42-29 99-97 104-46 4-82-10-136-14Z" fill="url(#warm)"/>
+    <path d="M129 193c116-61 198-58 275-10 78 48 117 60 219 27M121 218c115-60 200-55 279-10 76 44 121 59 228 22M116 244c117-61 200-54 278-9 81 47 132 55 244 16M110 270c120-61 200-54 280-10 84 47 137 55 257 13" fill="none" stroke="#f6f1df" stroke-width="2" opacity=".83"/>
+    <circle cx="657" cy="116" r="46" fill="#f1e8d0" opacity=".8"/>
+    <path d="M79 499c195-17 376 19 628-5" fill="none" stroke="#96a18c" stroke-width="1.4" opacity=".55"/>
+  </g>
+</svg>
