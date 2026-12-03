@@ -1,0 +1,9 @@
+# Preliminary public preview; keep out of search results.
+Options -Indexes
+DirectoryIndex index.html Default.html
+ErrorDocument 404 /404.html
+<IfModule mod_headers.c>
+ Header set X-Robots-Tag "noindex, nofollow, noarchive"
+ Header set X-Content-Type-Options "nosniff"
+ Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

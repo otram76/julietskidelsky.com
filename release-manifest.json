@@ -1,0 +1,74 @@
+{
+  "release": "2026-12-03-preview-01",
+  "environment": "public design preview",
+  "origin": "https://julietskidelsky.com",
+  "searchIndexing": false,
+  "automaticPublishing": false,
+  "files": [
+    {
+      "path": ".htaccess",
+      "sha256": "6f62f9e7941e463dd65c0e200481d59279de30594c0440078f6d1631d24505cd",
+      "bytes": 342
+    },
+    {
+      "path": "404.html",
+      "sha256": "60926d12593d906445ddfaf751831930df7bdefa01948bc550a601aa82fee482",
+      "bytes": 3391
+    },
+    {
+      "path": "about/index.html",
+      "sha256": "100b9d043016980f4891919a698e4a1f65e763a68e39527f38f79994a14b48d2",
+      "bytes": 7212
+    },
+    {
+      "path": "assets/juliet-portrait.jpg",
+      "sha256": "07a224e28e112b416eb8c75eb6ba6383d52335a978cd37894be16b0ff13e5fdd",
+      "bytes": 177095
+    },
+    {
+      "path": "assets/logo-mark.svg",
+      "sha256": "4307db41b991d3d4fb65b15c684df31572f28336a80609e7a7df192c0b2cdcd9",
+      "bytes": 399
+    },
+    {
+      "path": "assets/site.css",
+      "sha256": "54c3a027b12050eda4b22511277c8cccc47c2b76b6061bab2738f41f68d12ffa",
+      "bytes": 15725
+    },
+    {
+      "path": "assets/site.js",
+      "sha256": "0f47ed0c2272e868e9759ca7795d87a75fd3962956d2c1a079d075b4cb21d1d4",
+      "bytes": 1643
+    },
+    {
+      "path": "assets/therapy-room.svg",
+      "sha256": "58d3391e9a62a003c88e20adfd572a9d76c998c3e42bca77b7c4eb9ecc8ff6a8",
+      "bytes": 11805
+    },
+    {
+      "path": "blog/index.html",
+      "sha256": "160f486d2b796841cf3b54ea8e6d3dc80281d0db9db8cd62671bab1b93904c93",
+      "bytes": 5319
+    },
+    {
+      "path": "contact/index.html",
+      "sha256": "ad6bbf3ce49c905be00aa348aa7cb8f17298baf86e92aaccf8b320c8751a36a6",
+      "bytes": 5476
+    },
+    {
+      "path": "index.html",
+      "sha256": "3e51807ab311628febe954ac1aff61db14eb8b350f82c23954f28f3fc19d0c84",
+      "bytes": 8025
+    },
+    {
+      "path": "privacy/index.html",
+      "sha256": "cf894a058e92f760e6062448caec30586eb9ff6bc8a9e112237b81cd489ea71d",
+      "bytes": 5008
+    },
+    {
+      "path": "robots.txt",
+      "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+      "bytes": 26
+    }
+  ]
+}
