@@ -34,3 +34,7 @@ Upload the contents of `dist/` to the website's existing SiteGround `public_html
 Before uploading, verify the exact release is recoverable from the repository and its manifest. Check public HTTPS responses, routes, assets, robots and the X-Robots-Tag after transfer. Do not mark the CMS publisher as functional from a manual transfer.
 
 For rollback to the initial holding page, rename this release's `index.html` so it is no longer a directory index; SiteGround's preserved `Default.html` then remains the fallback. Restore the versioned release files to return to this preview. Keep certificate-validation files unchanged. No DNS or email configuration changes are needed.
+
+## Design refinement
+
+Preview 02 centres the visitor, Juliet and the therapeutic relationship. The original room illustration remains in the hero, as requested. The room is an implicit reference for warmth and familiarity, not the subject of the copy or selling point. Repeated room/space hooks were removed from headlines, article and newsletter sections, About copy and metadata.

@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-03-preview-01",
+  "release": "2026-12-03-preview-02",
   "environment": "public design preview",
   "origin": "https://julietskidelsky.com",
   "searchIndexing": false,
@@ -12,13 +12,13 @@
     },
     {
       "path": "404.html",
-      "sha256": "60926d12593d906445ddfaf751831930df7bdefa01948bc550a601aa82fee482",
-      "bytes": 3391
+      "sha256": "1d99119ee87c7e0f3d00c917ca038fa23e1c0e07a2c1c69aa529a7699f897314",
+      "bytes": 3365
     },
     {
       "path": "about/index.html",
-      "sha256": "100b9d043016980f4891919a698e4a1f65e763a68e39527f38f79994a14b48d2",
-      "bytes": 7212
+      "sha256": "e119e8a2dad309b0ee11d4dd7e3953fb3b7cb0ef0bbc45b3fff5a010562f9a8e",
+      "bytes": 7146
     },
     {
       "path": "assets/juliet-portrait.jpg",
@@ -32,8 +32,8 @@
     },
     {
       "path": "assets/site.css",
-      "sha256": "54c3a027b12050eda4b22511277c8cccc47c2b76b6061bab2738f41f68d12ffa",
-      "bytes": 15725
+      "sha256": "eeacb51ca5d0d2e0cbdf7d7413cc3b26f5cf11a5834e2c9a637c4744d4a54812",
+      "bytes": 15775
     },
     {
       "path": "assets/site.js",
@@ -47,23 +47,23 @@
     },
     {
       "path": "blog/index.html",
-      "sha256": "160f486d2b796841cf3b54ea8e6d3dc80281d0db9db8cd62671bab1b93904c93",
-      "bytes": 5319
+      "sha256": "78d7fb5798e6a6d46fbd80e55b531267212eb0f22fd86003c187a86ff1209036",
+      "bytes": 5236
     },
     {
       "path": "contact/index.html",
-      "sha256": "ad6bbf3ce49c905be00aa348aa7cb8f17298baf86e92aaccf8b320c8751a36a6",
-      "bytes": 5476
+      "sha256": "07b4e594a9f39275aee17100a41f57b2d8a7dcab414d658a4bf1a0ec5e62e679",
+      "bytes": 5450
     },
     {
       "path": "index.html",
-      "sha256": "3e51807ab311628febe954ac1aff61db14eb8b350f82c23954f28f3fc19d0c84",
-      "bytes": 8025
+      "sha256": "fd1b7afc082dc4ff9b086216bfe77d07bed9fb817a0e47fd0a904df104e53a88",
+      "bytes": 7925
     },
     {
       "path": "privacy/index.html",
-      "sha256": "cf894a058e92f760e6062448caec30586eb9ff6bc8a9e112237b81cd489ea71d",
-      "bytes": 5008
+      "sha256": "3303a97d260ac17fe2e56ecae3167b0c36deee269faeb29fbb67a34d964c4af3",
+      "bytes": 4982
     },
     {
       "path": "robots.txt",

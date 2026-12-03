@@ -2,22 +2,26 @@
   "practiceName": "Juliet Skidelsky Therapy",
   "home": {
     "eyebrow": "Integrative counselling in Beckenham",
-    "heading": "A space to pause, reflect and be yourself.",
-    "intro": "You may know what has brought you to therapy, or simply feel that something isn't quite right. I offer a warm, thoughtful space to explore what is happening in your life, at a pace we shape together.",
+    "heading": "Let’s begin with you.",
+    "intro": "You may know what has brought you to therapy, or simply feel that something isn’t quite right. I listen with care and curiosity, and together we can explore what is happening in your life, at a pace we shape together.",
     "primaryCta": "Get in touch",
     "secondaryCta": "Meet Juliet",
     "aboutHeading": "Hello, I'm Juliet.",
     "about": "My approach is integrative and grounded in person-centred counselling. I place our relationship and your own experience at the heart of the work, drawing on different perspectives in response to what feels relevant to you.",
-    "approachHeading": "Making room for your experience.",
+    "approachHeading": "Your experience. Our starting point.",
     "approach": "Together, we can explore thoughts, feelings, relationships and the experiences that have shaped you. There is no need to have everything figured out, or to share more than feels manageable.",
-    "themes": ["Anxiety and overwhelm", "Self-esteem and self-understanding", "Relationships and family concerns"],
+    "themes": [
+      "Anxiety and overwhelm",
+      "Self-esteem and self-understanding",
+      "Relationships and family concerns"
+    ],
     "mindBodyHeading": "Listening to mind and body.",
     "mindBody": "Emotions can show up in the body as well as in our thoughts. Where it feels helpful, we may gently notice these sensations as another way to understand your experience. This is always an invitation, and something we approach together."
   },
   "about": {
     "heading": "A thoughtful, collaborative approach to counselling.",
     "paragraphs": [
-      "I believe that being heard with care and curiosity can make room for greater understanding. My work is grounded in the therapeutic relationship: a space where your experience, needs, choices and pace matter.",
+      "I believe that being heard with care and curiosity can help us understand ourselves more fully. My work is grounded in the therapeutic relationship, with respect for your experience, needs, choices and pace.",
       "An integrative approach means drawing thoughtfully on different ideas rather than expecting everyone to fit one model. We might explore what is happening in your life now, how earlier experiences have shaped familiar patterns, or how you relate to yourself and others.",
       "Before training as a counsellor, I worked in primary education with children and families from a range of backgrounds. This experience deepened my appreciation of emotional development, attentive listening and supportive relationships.",
       "I am particularly interested in the relationship between mind and body, and in how earlier experiences and attachment patterns can influence our feelings and relationships. We can explore what feels relevant to you, with openness and without rushing."
@@ -29,7 +33,7 @@
     "location": "Beckenham, Southeast London"
   },
   "journal": {
-    "heading": "Notes for a more thoughtful life.",
+    "heading": "Thoughts on being human.",
     "intro": "Reflections on emotional wellbeing, relationships and the connection between mind and body.",
     "emptyState": "The first articles are on their way."
   },
