@@ -11,7 +11,7 @@ const articles=JSON.parse(await fs.readFile(path.join(root,'articles.json'),'utf
 const forms=JSON.parse(await fs.readFile(path.join(root,'forms.json'),'utf8'));
 const esc=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const origin='https://julietskidelsky.com';
-const release='2026-12-04-preview-05';
+const release='2026-12-04-preview-06';
 const brand=`<a class="brand" href="/" aria-label="Juliet Skidelsky home"><img class="brand-mark" src="/assets/logo-mark.svg" width="46" height="49" alt=""><span class="brand-name">Juliet Skidelsky<span class="brand-subtitle">Counselling &amp; Psychotherapy</span></span></a>`;
 
 function socialLinks(){return `<div class="social-links">${content.social.linkedin?`<a href="${esc(content.social.linkedin)}" target="_blank" rel="noopener noreferrer"><span class="social-symbol linkedin-symbol" aria-hidden="true">in</span>LinkedIn<span class="sr-only"> (opens a new tab)</span></a>`:''}<a href="${esc(content.social.x)}" target="_blank" rel="noopener noreferrer"><span class="social-symbol" aria-hidden="true">𝕏</span>X<span class="sr-only"> (opens a new tab)</span></a></div>`;}
@@ -23,8 +23,25 @@ function footer(){return `<footer class="site-footer"><div class="wrap footer-to
 function notionForm(form, kind){return `<div class="notion-form"><iframe src="${esc(form.embed)}" title="${kind==='newsletter'?'Subscribe to Juliet’s weekly newsletter':'Contact Juliet'}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" height="${kind==='newsletter'?850:950}"></iframe><p class="small form-service-note">${kind==='newsletter'?'Your subscription details':'Your enquiry'} will be sent to Juliet through Notion. <a href="/privacy/">Privacy information</a>. If the form does not load, <a href="${esc(form.url)}" target="_blank" rel="noopener noreferrer">open the form in a new tab</a>.</p></div>`;}
 function newsletter(){return `<section class="newsletter" aria-labelledby="newsletter-title"><div class="wrap newsletter-inner"><div><p class="eyebrow">Letters from Juliet</p><h2 id="newsletter-title">A thoughtful note<br>from Juliet.</h2></div><div><p>Reflections on emotional wellbeing, relationships and the connections between mind and body, delivered to your inbox.</p><a class="button button-light" href="/newsletter/">Subscribe to my weekly newsletter</a><p class="newsletter-small">Choose what you receive. Unsubscribe whenever you wish.</p></div></div></section>`;}
 function contactStrip(home=false){return `<section class="contact-strip"><div class="wrap contact-strip-inner"><div><h2>${home?esc(content.home.payoff):'You don’t need the perfect<br>words to begin.'}</h2><p>A question, a thought, a sense that something could be different.<br>You are welcome to get in touch.</p></div><a class="button" href="/contact/">Start a conversation</a></div></section>`;}
-function layout({route,title,description,body}){return `<!doctype html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><meta name="robots" content="noindex, nofollow, noarchive"><meta name="theme-color" content="#405a48"><meta name="release" content="${release}"><link rel="canonical" href="${origin}${route}"><meta property="og:type" content="website"><meta property="og:site_name" content="Juliet Skidelsky"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${origin}${route}"><meta property="og:image" content="${origin}/assets/juliet-portrait.jpg"><meta property="og:image:alt" content="Juliet Skidelsky"><link rel="icon" type="image/svg+xml" href="/assets/logo-mark.svg"><link rel="stylesheet" href="/assets/site.css?v=${release}"><script src="/assets/site.js?v=${release}" defer></script></head><body>${header(route)}<main id="main">${body}</main>${footer()}</body></html>\n`;}
+function layout({route,title,description,body,article=null}){
+ const socialImage=article && /\.(?:jpe?g|png|webp|gif)$/i.test(article.image) ? article.image : '/assets/juliet-portrait.jpg';
+ const socialAlt=article && socialImage===article.image ? article.imageAlt : 'Juliet Skidelsky';
+ const socialURL=new URL(socialImage,origin).href;
+ const socialMetadata=`<meta property="og:type" content="${article?'article':'website'}">
+<meta property="og:site_name" content="Juliet Skidelsky">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${origin}${route}">
+<meta property="og:image" content="${esc(socialURL)}">
+<meta property="og:image:alt" content="${esc(socialAlt)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@julietskidelsky">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(description)}">
+<meta name="twitter:image" content="${esc(socialURL)}">
+<meta name="twitter:image:alt" content="${esc(socialAlt)}">`;
+ return `<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><meta name="robots" content="noindex, nofollow, noarchive"><meta name="theme-color" content="#405a48"><meta name="release" content="${release}"><link rel="canonical" href="${origin}${route}">${socialMetadata}<link rel="icon" type="image/svg+xml" href="/assets/logo-mark.svg"><link rel="stylesheet" href="/assets/site.css?v=${release}"><script src="/assets/site.js?v=${release}" defer></script></head><body>${header(route)}<main id="main">${body}</main>${footer()}</body></html>\n`;}
 
 const home=`<section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><p class="eyebrow">${esc(content.home.eyebrow)}</p><h1 class="service-heading">Counselling &amp;<br><em>psychotherapy.</em></h1><p class="hero-intro">${esc(content.home.intro)}</p><div class="actions"><a class="button" href="/contact/">Get in touch</a><a class="text-link" href="/about/">Meet Juliet</a></div><div class="hero-foot"><span>A thoughtful approach</span><span>Your experience, your pace</span></div></div><div class="hero-art"><img src="/assets/therapy-room.svg" width="700" height="720" alt="An illustrated, warmly lit room with comfortable chairs, books and plants"></div></div></section>
 <div class="quiet-line"><div class="wrap quiet-line-inner"><p>Careful listening. Thoughtful conversation.</p><span>London, Beckenham and online</span></div></div>
@@ -51,14 +68,14 @@ const pages=[
  {route:'/newsletter/',title:'Weekly newsletter | Juliet Skidelsky',description:'Subscribe to Juliet’s weekly newsletter about emotional wellbeing, relationships and mind and body.',body:`<section class="page-hero tint"><div class="wrap"><p class="eyebrow">Letters from Juliet</p><h1>A thoughtful note<br>for your <em>week.</em></h1><p class="lede">Subscribe to my weekly newsletter for reflections on emotional wellbeing, relationships and the connections between mind and body.</p></div></section><section class="section"><div class="wrap newsletter-form-wrap">${forms.newsletter?notionForm(forms.newsletter,'newsletter'):'<p>Newsletter form setup is in progress.</p>'}</div></section>`},
  {route:'/contact/',title:'Get in touch | Juliet Skidelsky',description:'Contact Juliet Skidelsky in Beckenham to ask a question or explore working together.',body:contact},
  {route:'/privacy/',title:'Privacy | Juliet Skidelsky',description:'Privacy information for the preliminary Juliet Skidelsky website.',body:privacy},
- ...articles.map(article=>({route:articlePath(article),title:`${article.title} | Juliet Skidelsky`,description:article.excerpt,body:renderArticleBody(article)}))
+ ...articles.map(article=>({route:articlePath(article),title:`${article.title} | Juliet Skidelsky`,description:article.excerpt,body:renderArticleBody(article),article}))
 ];
 await fs.rm(out,{recursive:true,force:true});
 await fs.mkdir(out,{recursive:true});
 await fs.cp(path.join(root,'assets'),path.join(out,'assets'),{recursive:true});
 for(const page of pages){const dir=path.join(out,page.route);await fs.mkdir(dir,{recursive:true});await fs.writeFile(path.join(dir,'index.html'),layout(page));}
 await fs.writeFile(path.join(out,'404.html'),layout({route:'/404.html',title:'Page not found | Juliet Skidelsky',description:'Find your way back to the Juliet Skidelsky website.',body:'<section class="not-found wrap"><p class="eyebrow">Page not found</p><h1>A moment to<br>find your way.</h1><p>The page you’re looking for isn’t here.</p><a class="button" href="/">Back to the homepage</a></section>'}));
-await fs.writeFile(path.join(out,'robots.txt'),'User-agent: *\nDisallow: /\n');
+await fs.writeFile(path.join(out,'robots.txt'),'# Allow X link previews while other crawlers remain blocked.\nUser-agent: Twitterbot\nAllow: /\n\nUser-agent: *\nDisallow: /\n');
 await fs.writeFile(path.join(out,'.htaccess'),'# Preliminary public preview; keep out of search results.\nOptions -Indexes\nDirectoryIndex index.html Default.html\nErrorDocument 404 /404.html\n<IfModule mod_headers.c>\n Header set X-Robots-Tag "noindex, nofollow, noarchive"\n Header set X-Content-Type-Options "nosniff"\n Header set Referrer-Policy "strict-origin-when-cross-origin"\n</IfModule>\n');
 const files=[];
 async function visit(dir){for(const item of (await fs.readdir(dir,{withFileTypes:true})).sort((a,b)=>a.name.localeCompare(b.name))){const full=path.join(dir,item.name);if(item.isDirectory())await visit(full);else{const bytes=await fs.readFile(full);files.push({path:path.relative(out,full).split(path.sep).join('/'),sha256:crypto.createHash('sha256').update(bytes).digest('hex'),bytes:bytes.length});}}}

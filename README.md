@@ -20,7 +20,7 @@ The deterministic build emits `dist/` and a SHA-256 release manifest. The versio
 
 ## Preview status
 
-- All pages include `noindex, nofollow, noarchive`. `robots.txt` disallows crawling and `.htaccess` adds an X-Robots-Tag. These are search indexing requests, not access restrictions.
+- All pages include `noindex, nofollow, noarchive`. `robots.txt` blocks general/search crawlers while allowing Twitterbot to fetch public link-preview metadata; `.htaccess` adds an X-Robots-Tag. These are search indexing requests, not access restrictions.
 - Contact and newsletter use public native Notion Forms feeding the existing private response database. Newsletter signup requires explicit consent. Both forms have been tested; clearly labelled test records must be excluded from mailings. Email alerts to Juliet are not configured because her sending account is not connected. Newsletter collection is enabled; automated mailings have not begun.
 - Three articles are explicitly labelled sample placeholders, without a Juliet byline. Matching records are saved as Draft in the existing Blog CMS. They demonstrate the article layout and are not approved editorial content.
 - Professional copy avoids unverified qualifications, accreditation, fees, availability and claims about outcomes.
@@ -58,3 +58,9 @@ Adds “My path to counselling and psychotherapy” by Juliet Skidelsky, dated 4
 The matching article and approved featured/social portrait are saved in the existing Notion Blog and Media Library. The main Articles table exposes Featured image. Editors select a Media Library record there; a new original image is uploaded into the media record’s Files property. Automated Notion-to-website publishing remains disabled; this is an explicitly requested manual release.
 
 Build, route/content regression checks, article/card ordering, desktop layout and 390px mobile reading checks pass. Release `2026-12-04-preview-05` was published to SiteGround and verified over HTTPS on 4 December 2026.
+
+## Preview 06
+
+Fixes the X link-preview configuration: adds server-rendered summary_large_image card metadata (title, description, portrait URL and alt text, site handle), uses article Open Graph type on article routes, and adds a Twitterbot-specific robots.txt allow rule. Other crawlers remain disallowed and all existing noindex controls remain. Existing JPEG portraits are reused; no article text or visible design changes.
+
+The build/content checks now require complete unique X card tags and supported absolute image URLs. Robots parsing verifies Twitterbot can fetch the article and image while Googlebot and Bingbot remain disallowed. This release corrects website-side preview configuration; X’s actual card display/cache must be checked separately. Release `2026-12-04-preview-06` is prepared for manual SiteGround deployment.

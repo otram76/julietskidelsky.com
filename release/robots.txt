@@ -1,2 +1,6 @@
+# Allow X link previews while other crawlers remain blocked.
+User-agent: Twitterbot
+Allow: /
+
 User-agent: *
 Disallow: /
