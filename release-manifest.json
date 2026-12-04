@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-04-preview-07",
+  "release": "2026-12-04-preview-08",
   "environment": "public design preview",
   "origin": "https://julietskidelsky.com",
   "searchIndexing": false,
@@ -12,13 +12,13 @@
     },
     {
       "path": "404.html",
-      "sha256": "7a0ead9dcdb77724dd02790b65548c5d2890e754d42ebc74268d4853a47f2939",
-      "bytes": 4180
+      "sha256": "5f54bd428ee20a43e1245a40f9ca3fdf5cc3f37c02ab33ad70d75f9ff1673e06",
+      "bytes": 4188
     },
     {
       "path": "about/index.html",
-      "sha256": "58e7aa79624bcffcf9d3861a24131d507a2f73aa40b1c62f64aa2f6913e10580",
-      "bytes": 8036
+      "sha256": "23e8571e233d79b8ea9a0f7b130a4f5418007d56fe96b9a16595dfb5db42f90a",
+      "bytes": 8044
     },
     {
       "path": "assets/article-feelings.svg",
@@ -72,48 +72,48 @@
     },
     {
       "path": "blog/index.html",
-      "sha256": "5ed0a72dea355d8acfe8ddae274d8e1447f4970fa030ad05ad77e1a75dbae4a6",
-      "bytes": 9730
+      "sha256": "00198d7b87d8c94318a027d497823f728c3f8a7d29c224b90c6a93fa396e8780",
+      "bytes": 9738
     },
     {
       "path": "blog/my-path-to-counselling-and-psychotherapy/index.html",
-      "sha256": "02fabd52ca1484a2c7e56318dcb9a30fe72d3caccedf0b3798426693af71ea29",
-      "bytes": 8994
+      "sha256": "b260643001bc892cf47537186b59f099b7dd5d450f77cc0352ddab3e4aa8cb83",
+      "bytes": 9002
     },
     {
       "path": "blog/noticing-mind-and-body-together/index.html",
-      "sha256": "75731a15358713ff8d1dc6ba3322e9e221892a2a297481c14ab00eeae13fd07b",
-      "bytes": 6893
+      "sha256": "34786e20aa78e103416c48df8e9336d0d20415377e57735c5ec85680ce27ff90",
+      "bytes": 6901
     },
     {
       "path": "blog/the-patterns-we-bring-to-relationships/index.html",
-      "sha256": "66ba8dabb6c8c10cf1767c4db2d2da65d118ecff3c49909c8f582912436be1fd",
-      "bytes": 7003
+      "sha256": "81e3a0d71630d162b3523e94458b173db5845011da94fca15fb1a96231fa2814",
+      "bytes": 7011
     },
     {
       "path": "blog/when-feelings-are-difficult-to-name/index.html",
-      "sha256": "47b34066dea7e252fddbb4f0967c0af9d175b22549deef78af93535e5e4993bb",
-      "bytes": 6857
+      "sha256": "1cd3fc8d855060601820b112d0aa01c5d1e33058558aed0aff3a5806aece0f3b",
+      "bytes": 6865
     },
     {
       "path": "contact/index.html",
-      "sha256": "b3a683b0718780de8d56edd46af778e14a7f4813bfb0e299b0e51bd5898e0fe7",
-      "bytes": 5932
+      "sha256": "72146cca6932f9e7ec0838985371ccfc9db3e0e60e7b934c0da5c19c08d9449b",
+      "bytes": 5940
     },
     {
       "path": "index.html",
-      "sha256": "b716ac8d28f476cf1cdd382518721c979b30c67b246d32eef3591df28e496d5a",
-      "bytes": 11961
+      "sha256": "8ab5da76c4a3658b4ebb1811577e2f941ffdd4504ae341e17a45ccaa2ab659ad",
+      "bytes": 11969
     },
     {
       "path": "newsletter/index.html",
-      "sha256": "6af1142f373322286a40ee1a89437ac10d9635c8595e51580b1c6ba5bb8a3234",
-      "bytes": 5081
+      "sha256": "4cc52efc71d1d7afa3d4516e95eb76584ec6df66b9d3e8ddebdafdcc6c229db5",
+      "bytes": 5089
     },
     {
       "path": "privacy/index.html",
-      "sha256": "aaa74d62cded9656377c8dbe97222910f28b6c68fed0d8750b0b354975cf21ca",
-      "bytes": 6652
+      "sha256": "d0f9f1ee590a2d5bf4e1172644abf257dc4fb865d6b996eba92f1c2e64d9e9f6",
+      "bytes": 6660
     },
     {
       "path": "robots.txt",

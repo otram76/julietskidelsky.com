@@ -20,7 +20,7 @@ for(const route of [...routes,'/404.html']){
  }
  if(!html.includes('name="twitter:card" content="summary_large_image"'))failures.push(route+': missing large X card');
  const shareImage=html.match(/name="twitter:image" content="([^"]+)"/)?.[1];
- if(!shareImage||!/^https:\/\/julietskidelsky\.com\/assets\/.*\.(?:jpe?g|png|webp|gif)$/i.test(shareImage))failures.push(route+': X card needs an absolute supported image URL');
+ if(!shareImage||!/^https:\/\/(?:www\.)?julietskidelsky\.com\/assets\/.*\.(?:jpe?g|png|webp|gif)$/i.test(shareImage))failures.push(route+': X card needs an absolute supported image URL');
  for(const match of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)){
   const url=match[1];
   try{const stat=await fs.stat(path.join(out,url));if(stat.isDirectory())await fs.access(path.join(out,url,'index.html'));}
