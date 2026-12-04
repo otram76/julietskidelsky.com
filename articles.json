@@ -1,5 +1,58 @@
 [
   {
+    "slug": "my-path-to-counselling-and-psychotherapy",
+    "title": "My path to counselling and psychotherapy",
+    "category": "My approach",
+    "date": "2026-12-04",
+    "displayDate": "4 December 2026",
+    "placeholder": false,
+    "author": "Juliet Skidelsky",
+    "excerpt": "A personal journey into counselling and psychotherapy, and the experiences that shape Juliet Skidelsky’s warm, thoughtful approach to therapy.",
+    "image": "/assets/juliet-portrait.jpg",
+    "imageAlt": "Juliet Skidelsky seated in an armchair with a notebook, looking towards the camera",
+    "imageWidth": 1100,
+    "imageHeight": 619,
+    "intro": "I’m Juliet Skidelsky. My path towards counselling and psychotherapy began with personal questions about wellbeing, experience and what it means to feel understood. Those questions continue to shape my approach to therapy: warm, curious and attentive to the person in front of me.",
+    "sections": [
+      {
+        "heading": "Where the questions began",
+        "paragraphs": [
+          "My own experience of persistent pain and unanswered questions led me to become interested in the relationship between mind and body. I remember how tiring it could be to search for an explanation, and how much it mattered to have my experience taken seriously.",
+          "That experience made me curious about the different ways we describe what is happening to us. Thoughts, feelings, relationships and bodily sensations can all form part of someone’s account of their life. I wanted to learn how to listen to that account with greater care, including the parts that are difficult to put into words."
+        ]
+      },
+      {
+        "heading": "Learning to listen",
+        "paragraphs": [
+          "Before training as a counsellor, I worked in primary education with children and families from a range of backgrounds. That work deepened my interest in emotional development and the relationships through which we come to understand ourselves and other people.",
+          "It also taught me to pay attention to context. The same situation can mean very different things to different people. What someone feels able to say may depend on the relationship, the moment and what has happened before. An attentive conversation leaves room for those differences."
+        ]
+      },
+      {
+        "heading": "What drew me to counselling",
+        "paragraphs": [
+          "Counselling brought these interests together. I was drawn to a way of working that values careful listening and gives someone’s experience sustained attention. A conversation can begin with a particular difficulty, a familiar pattern or a feeling that something needs more thought.",
+          "I am currently completing my professional counselling training. My approach is integrative, with a foundation in person-centred counselling. This means drawing thoughtfully on different perspectives while keeping the relationship we build, and what feels relevant to you, at the centre of the work."
+        ]
+      },
+      {
+        "heading": "My interest in mind and body",
+        "paragraphs": [
+          "My interest in mind and body remains part of this developing approach. I am curious about how people describe their experience through thoughts, emotions, memories and sensations. Sometimes an experience is still taking shape, and the words for it come gradually.",
+          "In therapy, that curiosity needs to follow the person. You may want to explore something you notice physically while speaking, or prefer to stay with the words and events you came to discuss. We can consider what feels useful together, without rushing to give everything a meaning."
+        ]
+      },
+      {
+        "heading": "Beginning with your experience",
+        "paragraphs": [
+          "My personal journey helped bring me to this work. When we meet, my attention is on your experience: what matters to you, what has brought you here and what you hope to understand more fully.",
+          "You might be looking for counselling because life feels overwhelming, because relationships have become difficult, or because a familiar way of coping no longer feels helpful. You may simply want time to think and speak with someone who listens carefully.",
+          "You do not need a finished explanation to begin. If you would like to explore therapy with me, you are welcome to get in touch. We can start with what you feel able to share."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "when-feelings-are-difficult-to-name",
     "title": "When feelings are difficult to name",
     "category": "Emotional wellbeing",

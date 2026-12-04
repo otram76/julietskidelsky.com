@@ -50,3 +50,11 @@ Home and Articles now show three image/title/excerpt/date cards and complete sam
 Adds the supplied conversation photo alongside the whole-person introduction on Home, retaining the existing home portrait and original illustrated hero. About Me uses the distinct navy-cardigan portrait. Navigation, footer, page label and metadata now say About Me; the established `/about/` URL is preserved. The three photos are served as local optimised JPEG assets with descriptive alt text. The home hero now explains the service with “Counselling & psychotherapy” and “In London, Beckenham and online”; “Let’s begin with you” appears in the closing home contact section. Home metadata and the supporting location line reflect the updated scope. Desktop and 390px mobile checks verified image loading, a single-column mobile photo layout and no horizontal overflow.
 
 Release `2026-12-04-preview-04` was published to SiteGround and verified over HTTPS on 4 December 2026. Live checks confirmed the updated Home and About Me pages, all three photo hashes, the page-linked versioned CSS and JavaScript, route responses and noindex protections.
+
+## Preview 05
+
+Adds “My path to counselling and psychotherapy” by Juliet Skidelsky, dated 4 December 2026, as the newest article. Home keeps its latest-three layout and shows this article first; Articles retains all three original labelled placeholders alongside it. The published article uses the existing Juliet portrait, author/date metadata and contact link, with no sample label. The renderer now distinguishes published articles from illustrative placeholders.
+
+The matching article and approved featured/social portrait are saved in the existing Notion Blog and Media Library. The main Articles table exposes Featured image. Editors select a Media Library record there; a new original image is uploaded into the media record’s Files property. Automated Notion-to-website publishing remains disabled; this is an explicitly requested manual release.
+
+Build, route/content regression checks, article/card ordering, desktop layout and 390px mobile reading checks pass. Release `2026-12-04-preview-05` is prepared for manual SiteGround deployment.

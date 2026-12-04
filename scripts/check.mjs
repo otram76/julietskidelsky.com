@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { newestArticles, articlePath } from './articles.mjs';
 const root=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const out=path.join(root,'dist');
 const articles=JSON.parse(await fs.readFile(path.join(root,'articles.json'),'utf8'));
@@ -27,15 +28,25 @@ const newsletter=await fs.readFile(path.join(out,'newsletter/index.html'),'utf8'
 if(!forms.newsletter?.embed||!newsletter.includes(forms.newsletter.embed))failures.push('Newsletter must use the real Notion form');
 for(const route of ['/','/blog/']){
  const html=await fs.readFile(path.join(out,route,'index.html'),'utf8');
- if((html.match(/<article class="article-card">/g)||[]).length!==3)failures.push(route+': expected three complete article cards');
+ const expectedCount=route==='/'?Math.min(3,articles.length):articles.length;
+ if((html.match(/<article class="article-card">/g)||[]).length!==expectedCount)failures.push(route+': missing article cards');
+ const newest=newestArticles(articles,1)[0];
+ const firstCard=html.match(/<article class="article-card">[\s\S]*?<\/article>/)?.[0]||'';
+ if(!firstCard.includes(articlePath(newest)))failures.push(route+': newest article must appear first');
  if(!html.includes('Subscribe to my weekly newsletter'))failures.push(route+': newsletter box missing');
 }
 for(const article of articles){
  const html=await fs.readFile(path.join(out,'blog',article.slug,'index.html'),'utf8');
- if(!html.includes('Placeholder article — sample content for this website preview.'))failures.push(article.slug+': sample label missing');
- if(!html.includes('It is not a published article by Juliet.'))failures.push(article.slug+': sample provenance missing');
+ if(article.placeholder){
+  if(!html.includes('Placeholder article — sample content for this website preview.'))failures.push(article.slug+': sample label missing');
+  if(!html.includes('It is not a published article by Juliet.'))failures.push(article.slug+': sample provenance missing');
+ }else{
+  if(/Placeholder article|Sample ·|not a published article/.test(html))failures.push(article.slug+': published article incorrectly labelled as a sample');
+  if(!html.includes('By '+article.author)||!html.includes(article.image)||!html.includes(article.date))failures.push(article.slug+': author, image or publication date missing');
+ }
 }
 const home=await fs.readFile(path.join(out,'index.html'),'utf8');
+if(articles.filter(article=>article.placeholder).length!==3)failures.push('All three original placeholder articles must remain available');
 if(home.includes('juliet-skidelsky-2696a7453'))failures.push('Known-wrong LinkedIn URL must not be published');
 if(!home.includes('/assets/therapy-room.svg'))failures.push('Original room illustration missing');
 if(!home.includes('social-bar')||!home.includes('https://x.com/julietskidelsky'))failures.push('Prominent social navigation missing');
