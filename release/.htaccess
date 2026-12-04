@@ -7,3 +7,13 @@ ErrorDocument 404 /404.html
  Header set X-Content-Type-Options "nosniff"
  Header set Referrer-Policy "strict-origin-when-cross-origin"
 </IfModule>
+# Revalidate crawl-policy updates without changing other asset cache lifetimes.
+<Files "robots.txt">
+ <IfModule mod_expires.c>
+  ExpiresActive Off
+ </IfModule>
+ <IfModule mod_headers.c>
+  Header unset Expires
+  Header set Cache-Control "public, max-age=300, must-revalidate"
+ </IfModule>
+</Files>

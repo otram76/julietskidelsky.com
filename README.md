@@ -64,3 +64,9 @@ Build, route/content regression checks, article/card ordering, desktop layout an
 Fixes the X link-preview configuration: adds server-rendered summary_large_image card metadata (title, description, portrait URL and alt text, site handle), uses article Open Graph type on article routes, and adds a Twitterbot-specific robots.txt allow rule. Other crawlers remain disallowed and all existing noindex controls remain. Existing JPEG portraits are reused; no article text or visible design changes.
 
 The build/content checks now require complete unique X card tags and supported absolute image URLs. Robots parsing verifies Twitterbot can fetch the article and image while Googlebot and Bingbot remain disallowed. This release corrects website-side preview configuration; X’s actual card display/cache must be checked separately. Release `2026-12-04-preview-06` was published to SiteGround and verified over HTTPS on 4 December 2026.
+
+## Preview 07
+
+Adds a `robots.txt`-only Apache cache override: disables `mod_expires` for that file, removes its Expires header and sets `Cache-Control: public, max-age=300, must-revalidate`. All existing global noindex and security headers, crawler permissions, article text, design and image assets are preserved.
+
+The SiteGround NGINX origin was observed serving `robots.txt` with a 180-day cache lifetime. Apache overrides may not affect files served directly by NGINX, so origin and public response headers must be checked after deployment. This preparation does not clear X’s own cached crawler policy or verify card rendering inside X. Release `2026-12-04-preview-07` is prepared for manual SiteGround deployment.
