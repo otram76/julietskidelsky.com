@@ -57,4 +57,4 @@ Adds “My path to counselling and psychotherapy” by Juliet Skidelsky, dated 4
 
 The matching article and approved featured/social portrait are saved in the existing Notion Blog and Media Library. The main Articles table exposes Featured image. Editors select a Media Library record there; a new original image is uploaded into the media record’s Files property. Automated Notion-to-website publishing remains disabled; this is an explicitly requested manual release.
 
-Build, route/content regression checks, article/card ordering, desktop layout and 390px mobile reading checks pass. Release `2026-12-04-preview-05` is prepared for manual SiteGround deployment.
+Build, route/content regression checks, article/card ordering, desktop layout and 390px mobile reading checks pass. Release `2026-12-04-preview-05` was published to SiteGround and verified over HTTPS on 4 December 2026.
