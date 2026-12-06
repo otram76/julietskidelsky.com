@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-06-preview-12",
+  "release": "2026-12-06-preview-13",
   "environment": "public design preview",
   "origin": "https://julietskidelsky.com",
   "searchIndexing": false,
@@ -12,12 +12,12 @@
     },
     {
       "path": "404.html",
-      "sha256": "d4dc6943bab54f54512dde83c9d49ede42fb06bb78f93625faa3a444dafe2683",
+      "sha256": "d4cd10c5ae3cb59bbb4bbe64a63fac83789403a4a4ddba56c0bf6709b993547a",
       "bytes": 4714
     },
     {
       "path": "about/index.html",
-      "sha256": "62560df617fb7d99d260a36dba38c0f3981536affbea96edbabefbfcb26d3016",
+      "sha256": "f5657e9207df005c4c96b6a7d01ef2e9d269b0fff020fc83aa3c354d926bba7e",
       "bytes": 8570
     },
     {
@@ -56,6 +56,11 @@
       "bytes": 399
     },
     {
+      "path": "assets/mind-body-sunlit-grasses-v2.jpg",
+      "sha256": "e2e3e26f0bf69271c32e5cd587a58493953b495e037d1ef2b53cd514d00929bf",
+      "bytes": 226331
+    },
+    {
       "path": "assets/mind-body-sunlit-grasses.jpg",
       "sha256": "c66bd09ca2ba568cf3fea3964d98803b632b1ec6c321a3244abb963117f74ce6",
       "bytes": 229759
@@ -77,52 +82,52 @@
     },
     {
       "path": "blog/index.html",
-      "sha256": "6730eb3cdb8070acc28f4520b360f3434ffba4a3fc728fdebbe2ff9bd7d5344d",
-      "bytes": 11184
+      "sha256": "1488048f79f76de281d25da3fbc71a732a19157a7b169a297c2c1c0a9bdbeaff",
+      "bytes": 11187
     },
     {
       "path": "blog/my-path-to-counselling-and-psychotherapy/index.html",
-      "sha256": "d06affc60fa71d36ce5a7c7fd99683f15eebbb334b39691615fdc1d9b2ed07b1",
+      "sha256": "bc5981559dfcdec9d2385d1cfebe0343f0b9d8adcf827b3435ccbde9e591c43f",
       "bytes": 9528
     },
     {
       "path": "blog/noticing-mind-and-body-together/index.html",
-      "sha256": "7286b08baaff95f3b32bbb4474859977d259b1a046fa2a61f413c7aab3172431",
+      "sha256": "7f81c37dae1e59f0cb94a8edb75928b6cc8f8a8561b2e090a76917ae70c8b79c",
       "bytes": 7427
     },
     {
       "path": "blog/the-patterns-we-bring-to-relationships/index.html",
-      "sha256": "1805d9c7be97c7cecc38ee551cd239cdcdf44e8d629287f6700deee8d50da70b",
+      "sha256": "92901c24d27355293f50eb5a4e48a74f22094eb88c115a1a46b840ca914a3215",
       "bytes": 7537
     },
     {
       "path": "blog/what-is-mind-body-syndrome/index.html",
-      "sha256": "24b0bc9f6807913938a941b0437bb013f646c667f408e5633a887802aea402a5",
-      "bytes": 12888
+      "sha256": "26092af1b432ee4d066845096a3cfc3c16a4914cbfbc404709a4e0cea7f39707",
+      "bytes": 12897
     },
     {
       "path": "blog/when-feelings-are-difficult-to-name/index.html",
-      "sha256": "2675c100e94058a9dbdcb98c5607788c3a02c0ee72dd6434103899327a713891",
+      "sha256": "6b6687616ad065eeaebe0dd3f3f37ea9d90774da6c63473d8fa077af8d5cd813",
       "bytes": 7391
     },
     {
       "path": "contact/index.html",
-      "sha256": "6dea1eec3f8295fc15d475533d6a42c8b383034323217819b416e86b6dd125a0",
+      "sha256": "0c594707110ceb81962f16306939abe6f3d2b4622ee5360ce02755341aed172c",
       "bytes": 6685
     },
     {
       "path": "index.html",
-      "sha256": "00dffae96f2758deb61e6a7adc4b26d5f5d45837379ac9879cce6cef83377a15",
-      "bytes": 12433
+      "sha256": "92d5f822b55944ccee1592da329a29b8adcb88f4271e2e487bfce5faa7514f1b",
+      "bytes": 12436
     },
     {
       "path": "newsletter/index.html",
-      "sha256": "8a4162903a58cc01283c4a10477d78e7a13b32b8409082d7ebf80d7438432561",
+      "sha256": "ebcaf0bd6593ff962bdc9cdff22c5511459903663739464d4ff2e68bd944a7cd",
       "bytes": 5615
     },
     {
       "path": "privacy/index.html",
-      "sha256": "530adf61722ba5ebcb8dd998390f1519fec4013bd7642c816137ef2ae5fc88f1",
+      "sha256": "f33d90e8ab8f7aec28103998b6333ca806eca283c4bfc46104bc8bc576965207",
       "bytes": 7186
     },
     {
