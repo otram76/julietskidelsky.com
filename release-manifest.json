@@ -1,5 +1,5 @@
 {
-  "release": "2026-12-06-preview-11",
+  "release": "2026-12-06-preview-12",
   "environment": "public design preview",
   "origin": "https://julietskidelsky.com",
   "searchIndexing": false,
@@ -12,13 +12,13 @@
     },
     {
       "path": "404.html",
-      "sha256": "4b2c0d93a55e2f81a2499ff0b118fb39baa383d2813208a63d68bd244e049591",
-      "bytes": 4276
+      "sha256": "d4dc6943bab54f54512dde83c9d49ede42fb06bb78f93625faa3a444dafe2683",
+      "bytes": 4714
     },
     {
       "path": "about/index.html",
-      "sha256": "250172c2e928ac9aa733f6f0b95d9a219294b68daf4e43e7a32bcacaba8ec35b",
-      "bytes": 8132
+      "sha256": "62560df617fb7d99d260a36dba38c0f3981536affbea96edbabefbfcb26d3016",
+      "bytes": 8570
     },
     {
       "path": "assets/article-feelings.svg",
@@ -62,8 +62,8 @@
     },
     {
       "path": "assets/site.css",
-      "sha256": "0a565e989f015d95c461de2604f9ff29ee6c61137bacfce73bb9e13627869b12",
-      "bytes": 23389
+      "sha256": "d803e8cf47c94a4d9adf93d7e28b992420d766dea79d9a7ad2c987c0ca6cbd68",
+      "bytes": 23318
     },
     {
       "path": "assets/site.js",
@@ -77,53 +77,53 @@
     },
     {
       "path": "blog/index.html",
-      "sha256": "e7ab6816d72e3a157ff03f190ac81cb4caf8af7796f3c85103a2eb6054b080ca",
-      "bytes": 10746
+      "sha256": "6730eb3cdb8070acc28f4520b360f3434ffba4a3fc728fdebbe2ff9bd7d5344d",
+      "bytes": 11184
     },
     {
       "path": "blog/my-path-to-counselling-and-psychotherapy/index.html",
-      "sha256": "e99bff4629ea74d72be7b84d1ff52eb37edd3fdecf8c3a9004401716a180e4b1",
-      "bytes": 9090
+      "sha256": "d06affc60fa71d36ce5a7c7fd99683f15eebbb334b39691615fdc1d9b2ed07b1",
+      "bytes": 9528
     },
     {
       "path": "blog/noticing-mind-and-body-together/index.html",
-      "sha256": "e5a8d30813e86a994b6e040e744a53af2afdd16046a8e3e8e2b6fe8392241076",
-      "bytes": 6989
+      "sha256": "7286b08baaff95f3b32bbb4474859977d259b1a046fa2a61f413c7aab3172431",
+      "bytes": 7427
     },
     {
       "path": "blog/the-patterns-we-bring-to-relationships/index.html",
-      "sha256": "a13e54d90691832da72a667d16e9a1568933b9cbf71a417506437223a8967da9",
-      "bytes": 7099
+      "sha256": "1805d9c7be97c7cecc38ee551cd239cdcdf44e8d629287f6700deee8d50da70b",
+      "bytes": 7537
     },
     {
       "path": "blog/what-is-mind-body-syndrome/index.html",
-      "sha256": "f2912e6453fdcd1373405c09aa673fca1abd8091245e497b7a4a260eace28298",
-      "bytes": 12450
+      "sha256": "24b0bc9f6807913938a941b0437bb013f646c667f408e5633a887802aea402a5",
+      "bytes": 12888
     },
     {
       "path": "blog/when-feelings-are-difficult-to-name/index.html",
-      "sha256": "8a3c2c3115fe51bf9728c7967063ce2ddea3c9090fee69af138641274ec394d8",
-      "bytes": 6953
+      "sha256": "2675c100e94058a9dbdcb98c5607788c3a02c0ee72dd6434103899327a713891",
+      "bytes": 7391
     },
     {
       "path": "contact/index.html",
-      "sha256": "b60d8272ae3ef3ba275c70f4c7cdcd4fa47409762d11eb7a54168cff4dd9109e",
-      "bytes": 6028
+      "sha256": "6dea1eec3f8295fc15d475533d6a42c8b383034323217819b416e86b6dd125a0",
+      "bytes": 6685
     },
     {
       "path": "index.html",
-      "sha256": "246e50ed5d61d81265a4118f5268625040b4d1fd4212c64fe914dde49fa20cd4",
-      "bytes": 11995
+      "sha256": "00dffae96f2758deb61e6a7adc4b26d5f5d45837379ac9879cce6cef83377a15",
+      "bytes": 12433
     },
     {
       "path": "newsletter/index.html",
-      "sha256": "1dfb251aa8de2a14f9b201e99f4fa8f97fdc0fa74be56e163fee19ffa2a2b8d1",
-      "bytes": 5177
+      "sha256": "8a4162903a58cc01283c4a10477d78e7a13b32b8409082d7ebf80d7438432561",
+      "bytes": 5615
     },
     {
       "path": "privacy/index.html",
-      "sha256": "b76b9a16025ca193a5c99c849d09c4f7b13cfa206ad8d69122929a761c1e9d04",
-      "bytes": 6748
+      "sha256": "530adf61722ba5ebcb8dd998390f1519fec4013bd7642c816137ef2ae5fc88f1",
+      "bytes": 7186
     },
     {
       "path": "robots.txt",

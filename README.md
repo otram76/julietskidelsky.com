@@ -110,3 +110,9 @@ The official X Card Validator accepted both the clean article URL and the [refre
 Changes the shared footer credit to “Made with Love ♥” and separates it from Privacy with a 24px gap, padded divider and consistent mobile spacing. Article content, images, social metadata and indexing controls are unchanged apart from the release identifier.
 
 Build/content checks pass. Local desktop and 390 × 844 mobile review verified the Privacy/credit grouping, divider and spacing with no horizontal overflow. Release `2026-12-06-preview-11` was published to SiteGround and verified over HTTPS on 6 December 2026. Three focused live checks confirmed the exact footer on Home and the mind-body syndrome article, full page HTML matching the release after Cloudflare email normalization, and the versioned CSS matching its manifest hash. Live desktop visual review also confirmed the spacing, divider and heart. Article content, images and social-card metadata remain unchanged.
+
+## Preview 12
+
+Shows one X glyph with an accessible link name, followed by a matching LinkedIn `in` icon. LinkedIn remains a non-link placeholder labelled “LinkedIn profile coming soon” until its profile URL is supplied. Shared square frames measure 34px in the top bar and 38px in the body/footer, with consistent mobile sizing. Article content, images, social-card metadata and the existing null LinkedIn URL are unchanged.
+
+Build/content checks pass. Local desktop header/footer and 390 × 844 mobile review verified the matching icon pair with no horizontal overflow. Accessibility inspection confirmed the X link opens a new tab and LinkedIn is a labelled image rather than a link. Release `2026-12-06-preview-12` is prepared for manual SiteGround deployment; the live icons have not yet been verified.
