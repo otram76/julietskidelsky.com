@@ -86,3 +86,11 @@ The existing Cloudflare Cache Response Rule `478eac03dd93417aac0c3773d7e711a3` i
 Post-deployment verification used the [tested share URL](https://www.julietskidelsky.com/blog/my-path-to-counselling-and-psychotherapy/?share=x-card-08). The official X Card Validator fetched the page, found 22 meta tags and reported “Card loaded successfully” without warnings. A new X composer automatically displayed the large portrait card with the article title and website domain. The test link and card were cleared without publishing a post. Independent HTTP checks confirmed both hostnames’ release HTML, metadata, the exact portrait bytes and the public `www` crawler policy.
 
 Existing DNS records and indexing restrictions remain intact: noindex controls are preserved, Twitterbot is allowed, and Googlebot and Bingbot remain blocked. Card rendering is verified for the tested `www` share URL; earlier apex links and existing posts are not promised a retroactive card refresh.
+
+## Preview 09
+
+Adds “What is mind-body syndrome?” dated 6 December 2026 as the newest article, using the approved existing Juliet portrait. Home retains its latest-three article layout and Articles includes all five entries, preserving the earlier published article and all three labelled placeholders. The new article links four public primary health sources under Further reading.
+
+The article renderer now supports an optional references array, escapes link text and URLs, and validates public absolute HTTPS links while rejecting private Notion sources, credential-bearing signed links and local addresses. Missing or empty references leave the four existing article bodies and cards unchanged. Private source material, Editorial notes and review artifacts are excluded from the public source and release.
+
+Build/content checks, focused reference-rendering checks and desktop/390px mobile reading review pass. The existing `www` social-image host, noindex controls, crawler permissions and five-minute public robots policy remain in place. Release `2026-12-06-preview-09` is prepared for manual SiteGround deployment; publication is pending restored authenticated hosting access. This new article is not yet live, and its live X card has not been tested.

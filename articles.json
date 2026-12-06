@@ -1,5 +1,90 @@
 [
   {
+    "slug": "what-is-mind-body-syndrome",
+    "title": "What is mind-body syndrome?",
+    "category": "Mind & body",
+    "date": "2026-12-06",
+    "displayDate": "6 December 2026",
+    "placeholder": false,
+    "author": "Juliet Skidelsky",
+    "excerpt": "Juliet Skidelsky reflects on persistent pain, the mind-body connection and how counselling can offer support alongside appropriate medical care.",
+    "image": "/assets/juliet-portrait.jpg",
+    "imageAlt": "Juliet Skidelsky seated in an armchair with a notebook, looking towards the camera",
+    "imageWidth": 1100,
+    "imageHeight": 619,
+    "intro": "Living with persistent pain can leave you searching for an explanation, sometimes long after the first symptoms appeared. My own experience of pain and unanswered questions drew me towards the relationship between mind and body. It remains an interest I approach with curiosity, care and respect for how individual each person’s experience can be.",
+    "sections": [
+      {
+        "heading": "What does mind-body syndrome mean?",
+        "paragraphs": [
+          "Mind-body syndrome, sometimes shortened to MBS, is a term used in some therapeutic approaches and writing about persistent physical symptoms, the nervous system, stress and emotional experience. People may come across it while looking for an explanation for symptoms that have been difficult to understand.",
+          "The phrase can be used in different ways. It is worth asking what someone means by it and what assessment supports their explanation. Other terms, including tension myositis syndrome (TMS) and neuroplastic pain, come from their own contexts and should not automatically be treated as interchangeable diagnoses.",
+          "For me, an interest in mind and body begins with paying attention to the whole person: their physical health, feelings, relationships and the circumstances in which they are living. A term can open a conversation, but it cannot establish why a particular person is in pain."
+        ]
+      },
+      {
+        "heading": "Pain is real, including when answers are incomplete",
+        "paragraphs": [
+          "Pain involves the body, brain and nervous system. With persistent pain, the pathways involved in processing pain can become more sensitive. Pain can sometimes continue after an injury has healed, and its intensity does not always provide a straightforward measure of tissue damage. NHS inform explains these changes in its introduction to chronic pain.",
+          "The International Association for the Study of Pain describes pain as a personal experience influenced by biological, psychological and social factors. This makes room for more than one influence without reducing someone’s experience to a single cause.",
+          "A normal scan or blood test does not prove that symptoms have a psychological cause. A test provides particular information; it does not describe everything a person is feeling or everything that may be contributing.",
+          "I remember how much it mattered to have my experience taken seriously while I was still searching for an explanation. I would want anyone seeking support to be able to describe what is happening without having to defend the reality of their pain."
+        ]
+      },
+      {
+        "heading": "Why medical assessment still matters",
+        "paragraphs": [
+          "Healthcare professionals commonly describe pain that persists or recurs beyond three months as chronic pain. NICE distinguishes between chronic primary pain, where an underlying condition does not adequately explain the pain or its impact, and chronic secondary pain, where an underlying condition does. These can occur together, and an assessment may need to be reconsidered as symptoms change.",
+          "This is more individual than dividing symptoms into a physical group and an emotional group. Someone can have an established medical condition while also experiencing stress, disturbed sleep or fear about what the pain means.",
+          "Persistent symptoms deserve an appropriate medical assessment. If pain is new, worsening or accompanied by new symptoms, speak to your GP. Exploring its emotional effects can sit alongside assessment and continuing healthcare; it does not require you to abandon them."
+        ]
+      },
+      {
+        "heading": "Pain, stress and emotional experience",
+        "paragraphs": [
+          "Living with pain can affect sleep, concentration, work and relationships. It can bring anxiety, frustration, sadness or a sense of loss. Thoughts and feelings can also influence how symptoms are experienced and how someone responds to them. These relationships can run in several directions.",
+          "Exploring emotional experience does not establish a single hidden cause for pain. Someone should not be made to feel responsible for symptoms because they have struggled to manage stress, or feel that they must uncover a particular memory before they can receive support.",
+          "In conversation, I might be curious about what has become difficult, what someone misses, or how they feel about the uncertainty they are carrying. These questions can help us understand more of their experience without needing one explanation for everything."
+        ]
+      },
+      {
+        "heading": "Where counselling and psychotherapy can fit",
+        "paragraphs": [
+          "Counselling and psychotherapy can offer time to explore the emotional impact of living with pain. There may be fears about the future, changes in relationships, frustration with uncertainty or the strain of trying to carry on as usual.",
+          "My approach is integrative, with a foundation in person-centred counselling. I am currently completing my professional counselling training. I value listening carefully, understanding what matters to you and shaping the conversation together.",
+          "Therapy might include noticing how you speak to yourself, considering the demands you are living with or finding words for feelings that have received little attention. We would follow what feels relevant to you, without requiring you to accept a particular explanation for your symptoms.",
+          "Specialist psychological treatments for pain are distinct approaches requiring appropriate training. General counselling should not be presented as a substitute for them or for medical care, and I cannot promise that talking will remove someone’s physical symptoms."
+        ]
+      },
+      {
+        "heading": "Finding your own way forward",
+        "paragraphs": [
+          "There is no single timetable or set of emotional discoveries that everyone should follow. Symptoms can fluctuate, and a difficult period does not by itself tell us why pain has increased or what will happen next. A flare-up may be a reason to review a care plan with a healthcare professional.",
+          "My experience helped bring me to this work, but it cannot supply the explanation for yours. What I hope to offer is careful listening, respect for what you are living with and room to think about what support would feel useful.",
+          "If you would like to explore the emotional impact of persistent pain through counselling, you are welcome to get in touch. We can begin with what you want someone to understand."
+        ]
+      }
+    ],
+    "references": [
+      {
+        "title": "NHS inform: What is chronic pain?",
+        "url": "https://www.nhsinform.scot/illnesses-and-conditions/brain-nerves-and-spinal-cord/chronic-pain/what-is-chronic-pain"
+      },
+      {
+        "title": "International Association for the Study of Pain: Pain terminology",
+        "url": "https://www.iasp-pain.org/resources/terminology/"
+      },
+      {
+        "title": "NICE NG193: Assessment of chronic pain and management of chronic primary pain",
+        "url": "https://www.nice.org.uk/guidance/ng193/chapter/recommendations"
+      },
+      {
+        "title": "NHS: Medically unexplained symptoms",
+        "url": "https://www.nhs.uk/conditions/medically-unexplained-symptoms/"
+      }
+    ]
+  },
+  {
     "slug": "my-path-to-counselling-and-psychotherapy",
     "title": "My path to counselling and psychotherapy",
     "category": "My approach",

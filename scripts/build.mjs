@@ -11,7 +11,7 @@ const articles=JSON.parse(await fs.readFile(path.join(root,'articles.json'),'utf
 const forms=JSON.parse(await fs.readFile(path.join(root,'forms.json'),'utf8'));
 const esc=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const origin='https://julietskidelsky.com';
-const release='2026-12-04-preview-08';
+const release='2026-12-06-preview-09';
 const brand=`<a class="brand" href="/" aria-label="Juliet Skidelsky home"><img class="brand-mark" src="/assets/logo-mark.svg" width="46" height="49" alt=""><span class="brand-name">Juliet Skidelsky<span class="brand-subtitle">Counselling &amp; Psychotherapy</span></span></a>`;
 
 function socialLinks(){return `<div class="social-links">${content.social.linkedin?`<a href="${esc(content.social.linkedin)}" target="_blank" rel="noopener noreferrer"><span class="social-symbol linkedin-symbol" aria-hidden="true">in</span>LinkedIn<span class="sr-only"> (opens a new tab)</span></a>`:''}<a href="${esc(content.social.x)}" target="_blank" rel="noopener noreferrer"><span class="social-symbol" aria-hidden="true">𝕏</span>X<span class="sr-only"> (opens a new tab)</span></a></div>`;}

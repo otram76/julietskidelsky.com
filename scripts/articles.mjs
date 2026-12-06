@@ -33,6 +33,31 @@ export function renderArticleCards(articles, { limit = 3, headingLevel = 3 } = {
   }).join('')}</div>`;
 }
 
+function renderReferences(references) {
+  if (references == null || (typeof references === 'string' && !references.trim())) return '';
+  if (!Array.isArray(references)) throw new Error('Article references must be an array.');
+  if (!references.length) return '';
+  const links = references.map(reference => {
+    if (typeof reference?.title !== 'string' || !reference.title.trim() || typeof reference.url !== 'string') {
+      throw new Error('Article references need a title and a public HTTPS URL.');
+    }
+    const value = reference.url.trim();
+    let url;
+    try { url = new URL(value); } catch { throw new Error('Article references need an absolute HTTPS URL.'); }
+    const host = url.hostname.toLowerCase().replace(/\.$/, '');
+    const privateSource = /(?:^|\.)(?:notion\.(?:com|so|site)|notion-static\.com|notionusercontent\.com)$/.test(host)
+      || /notion-file-block|prod-files-secure|collection:\/\//i.test(url.href)
+      || [...url.searchParams.keys()].some(key => /^(?:X-Amz-(?:Credential|Signature|Security-Token)|X-Goog-(?:Credential|Signature))$/i.test(key));
+    const localHost = host === 'localhost' || /\.(?:localhost|local|internal)$/.test(host)
+      || /^\[/.test(host) || /^\d+(?:\.\d+){3}$/.test(host);
+    if (!/^https:\/\//i.test(value) || /[\u0000-\u0020\u007f]/.test(value) || url.protocol !== 'https:' || url.username || url.password || privateSource || localHost) {
+      throw new Error('Article references need a public HTTPS URL without private source credentials.');
+    }
+    return `<li><a href="${escapeHTML(url.href)}">${escapeHTML(reference.title.trim())}</a></li>`;
+  });
+  return `\n        <section class="article-references"><h2>Further reading</h2><ul>${links.join('')}</ul></section>`;
+}
+
 export function renderArticleBody(article) {
   const placeholder = article.placeholder !== false;
   return `<article class="article-page">
@@ -47,7 +72,7 @@ export function renderArticleBody(article) {
       <img class="article-page-art" src="${escapeHTML(article.image)}" width="${article.imageWidth || 800}" height="${article.imageHeight || 560}" alt="${escapeHTML(article.imageAlt)}">
       <div class="article-prose">
         <p class="article-lede">${escapeHTML(article.intro)}</p>
-        ${article.sections.map(section => `<section><h2>${escapeHTML(section.heading)}</h2>${section.paragraphs.map(paragraph => `<p>${escapeHTML(paragraph)}</p>`).join('')}</section>`).join('')}
+        ${article.sections.map(section => `<section><h2>${escapeHTML(section.heading)}</h2>${section.paragraphs.map(paragraph => `<p>${escapeHTML(paragraph)}</p>`).join('')}</section>`).join('')}${renderReferences(article.references)}
         ${placeholder ? '<p class="article-end-note">This is illustrative placeholder content for the design preview. It is not a published article by Juliet.</p>' : '<p class="article-end-note"><a href="/contact/">Get in touch with Juliet</a> to ask a question or explore working together.</p>'}
         <a class="text-link" href="/blog/">Back to all articles</a>
       </div>
